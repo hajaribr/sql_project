@@ -28,5 +28,6 @@ The project includes the learning process and SQL projects covering advanced SQL
 | **Source** | [YouTube Tutorial](https://www.youtube.com/watch?v=LdrFyNqmsZo&t=11612s) |
 | **Target Completion** | 23 December 2026 |
 | **Duration** | 2 Days |
-
+| **Notes** | [Geeksforgeeks](https://www.geeksforgeeks.org/sql/sql-tutorial/)
 ---
+
