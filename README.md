@@ -1,20 +1,32 @@
-**## Overview**
+# SQL Projects
 
-The project includes the learning process and SQL projects covering advanced SQL analytics. The end game is to include the SQL in the web interactive dashboard
+---
 
+## 📌 Overview
 
-**## Objective**
+The project includes the learning process and SQL projects covering advanced SQL analytics.
 
-1. Recap the basic understanding of SQL
-2. Practices
-3. Intermediate/Advanced SQL
-4. Projects - Financial Analytics
+**End Goal:** To integrate SQL into an interactive web dashboard.
 
+---
 
-**## Phase 1: Learning**
+## 🎯 Objectives
 
-### SQL 4 hours from Youtube
+1. Recap the basic understanding of SQL.
+2. Practice SQL queries.
+3. Explore intermediate and advanced SQL.
+4. Develop projects focused on financial analytics.
 
-source: [Youtube](https://www.youtube.com/watch?v=LdrFyNqmsZo&t=11612s)
-target to complete: 23/12/2026 (2 days)
+---
 
+## 📚 Phase 1 — Learning
+
+### SQL Crash Course | 4 Hours
+
+| Details | Information |
+|:--|:--|
+| **Source** | [YouTube Tutorial](https://www.youtube.com/watch?v=LdrFyNqmsZo&t=11612s) |
+| **Target Completion** | 23 December 2026 |
+| **Duration** | 2 Days |
+
+---
